@@ -1,0 +1,48 @@
+{
+  "name": "hubspot-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for HubSpot CRM + Marketing Hub — let Claude read your pipeline, update contacts, and pull campaign metrics.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "hubspot-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hubspot",
+    "claude",
+    "anthropic",
+    "marketing",
+    "crm"
+  ],
+  "author": "Daniel Moran <daniel54269@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daniel54269/hubspot-mcp"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

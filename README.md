@@ -39,11 +39,7 @@ Built because almost every marketing team I've worked with has the same problem:
 
 ## Install
 
-```bash
-npm install -g hubspot-mcp
-```
-
-Or run from source:
+Install from source. This project is not on npm, and the npm package named `hubspot-mcp` is a different project.
 
 ```bash
 git clone https://github.com/daniel54269/hubspot-mcp
@@ -76,8 +72,8 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` on macOS 
 {
   "mcpServers": {
     "hubspot": {
-      "command": "npx",
-      "args": ["-y", "hubspot-mcp"],
+      "command": "node",
+      "args": ["/full/path/to/hubspot-mcp/dist/index.js"],
       "env": {
         "HUBSPOT_PRIVATE_APP_TOKEN": "pat-na1-xxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
         "HUBSPOT_MCP_ALLOW_WRITES": "false"
@@ -97,8 +93,8 @@ In `~/.cursor/mcp.json`:
 {
   "mcpServers": {
     "hubspot": {
-      "command": "npx",
-      "args": ["-y", "hubspot-mcp"],
+      "command": "node",
+      "args": ["/full/path/to/hubspot-mcp/dist/index.js"],
       "env": {
         "HUBSPOT_PRIVATE_APP_TOKEN": "pat-na1-..."
       }
